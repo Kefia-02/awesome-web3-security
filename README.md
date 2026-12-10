@@ -650,6 +650,7 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://github.com/ZhangZhuoSJTU/Web3Bugs [Bugs in Smart Contracts]
 - https://github.com/kadenzipfel/smart-contract-vulnerabilities [A collection of smart contract vulnerabilities]
 - https://github.com/cryptostaker2/blockchain-security-audits [Security audits]
+- https://chain.love [Chain.Love — Web3 security resource directory for finding smart contract audit providers and security tools such as static analyzers and formal verification tools across blockchain networks]
 - https://github.com/obheda12/Solidity-Security-Compendium [Solidity vuln]
 - https://github.com/0xsanny/solsec [Solana smart contract security]
 - https://github.com/crytic [Blockchain Security, by @trailofbits]
